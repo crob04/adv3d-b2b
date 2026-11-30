@@ -5,35 +5,20 @@ import Nav from '@/components/Nav';
 
 const gaId = process.env.NEXT_PUBLIC_GA_ID?.trim();
 
-export const metadata: Metadata = {
-  title: 'Advanced 3D — Contract Manufacturing for OEM and White-Label Partners',
-  description:
-    'Production-grade additive manufacturing and white-label digital foundry for OEM sourcing teams and design studios. Engineering review at intake, tolerance-confirmed output, NDA available on request.',
-  metadataBase: new URL('https://adv3d-b2b.vercel.app'),
-  openGraph: {
-    title: 'Advanced 3D — Contract Manufacturing for OEM and White-Label Partners',
-    description:
-      'Production-grade additive manufacturing and white-label digital foundry for OEM sourcing teams and design studios.',
-    type: 'website',
-  },
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+const siteUrl = 'https://b2b.advanc3dinc.com';
+const title = 'Production 3D Printing & White-Label Manufacturing | Advanced 3D';
+const description = 'Scope short-run and repeat production parts, tooling, and white-label manufacturing with Advanced 3D in Kinston, North Carolina.';
 
-const themeBootstrapScript = `
-(function () {
-  try {
-    var stored = localStorage.getItem('theme');
-    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-    var theme = stored || (prefersDark ? 'dark' : 'light');
-    if (theme === 'dark') {
-      document.documentElement.classList.add('dark');
-    }
-  } catch (e) {}
-})();
-`;
+export const metadata: Metadata = {
+  title,
+  description,
+  metadataBase: new URL(siteUrl),
+  alternates: { canonical: '/' },
+  openGraph: { title, description, type: 'website', url: '/', siteName: 'Advanced 3D',
+    images: [{ url: '/brand/production-bracket.jpg', alt: '3D-printed reinforced bracket' }] },
+  twitter: { card: 'summary_large_image' },
+  robots: { index: true, follow: true },
+};
 
 export default function RootLayout({
   children,
@@ -41,22 +26,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <link
-          rel="preconnect"
-          href="https://api.fontshare.com"
-          crossOrigin="anonymous"
-        />
-        <link
-          rel="stylesheet"
-          href="https://api.fontshare.com/v2/css?f[]=instrument-serif@400,500&f[]=satoshi@400,500,700&display=swap"
-        />
-        <script dangerouslySetInnerHTML={{ __html: themeBootstrapScript }} />
-      </head>
-      <body className="min-h-screen bg-brand-bg text-brand-text dark:bg-brand-dark-bg dark:text-brand-dark-text">
+    <html lang="en">
+      <body>
         <Nav />
-        <main>{children}</main>
+        <main id="main" tabIndex={-1}>{children}</main>
         {gaId ? (
           <>
             <Script src={`https://www.googletagmanager.com/gtag/js?id=${gaId}`} strategy="afterInteractive" />

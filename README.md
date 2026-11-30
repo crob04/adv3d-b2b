@@ -1,40 +1,18 @@
-# Advanc3D — B2B Contract Manufacturing
+# Advanced 3D B2B campaign
 
-Landing page for Adv3D's B2B contract-manufacturing and white-label digital-foundry services. Built to procurement-grade specifications: editorial serif display, industrial orange, dark-mode-aware, all copy written for senior procurement engineers and design-studio principals — not for hobbyists.
+Production and white-label manufacturing landing page at
+https://b2b.advanc3dinc.com/. This is a campaign, not an order portal.
 
-## Stack
+## Run
+- `npm ci`
+- `npm run dev` or `npm run build && npm start`
+- `npm run lint` and `npx tsc --noEmit`
 
-- Next.js 14 (App Router) + React 18
-- TypeScript
-- Tailwind CSS 3 (with brand tokens from `tailwind.config.ts`)
-- Fonts: Instrument Serif (display) + Satoshi (body), loaded from Fontshare
+## Intake and cutover
+- Production starts at the existing main-site Contact Us page; it handles the actual inquiry. Only allowlisted UTM keys carry across. The GA event is a click, not a submission.
+- White-label has a separate briefing section and drafts an email using the previously published partnership address; mailbox delivery was not verified. The existing Contact Us page is the web alternative. No customer emails are sent by this site.
+- No confidential drawings should go into a generic form before an appropriate transfer process is agreed.
+- When the new main site goes live, verify the root `/services/production-3d-printing/`, `/services/white-label-manufacturing/`, `/capabilities/`, and `/request-a-quote/` routes, then update links after checking intake and campaign attribution. Never link to unpublished staging paths.
 
-## Sections (in locked order)
-
-1. Hero — outcome-first headline `[Result]. [Result]. [Result.]`
-2. The Problem — procurement-grade agitation
-3. Why Us — production discipline + engineering intake + white-label discretion + multi-process floor
-4. What You Get — two-track split (OEM + White-Label)
-5. How It Works — four numbered steps
-6. Proof — honest scaffold (project gallery coming soon)
-7. FAQ — six procurement questions
-8. Final CTA — primary + secondary + escape-hatch email
-
-## Local development
-
-```bash
-npm install
-npm run dev      # development server
-npm run build    # production build
-npm start        # serve production build
-```
-
-## Analytics
-
-Set `NEXT_PUBLIC_GA_ID` in Vercel to enable the Google Analytics 4 tag. The tag is omitted when the variable is unset.
-
-## Source-of-truth documents
-
-- `COPY_BRIEF.md` — binding copy contract (hero through final CTA)
-- `VISUAL_SPEC.md` — design tokens, layout rules, QA checklist
-- `BRAND_DIRECTION.md` — voice, tone, audience vocabulary
+## Asset provenance
+The locally bundled Advanced 3D logo and reinforced bracket photo are the same artwork used on the company's November 2026 site review. Bracket image credit is Advanced 3D. The image illustrates a printed geometry and does not represent a documented customer case or quantitative performance claim. Both assets are served by the campaign itself; no runtime staging requests. Fonts are locally bundled under the included OFL notices.
