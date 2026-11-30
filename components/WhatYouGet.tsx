@@ -1,8 +1,8 @@
 const oemDeliverables = [
   'Functional prototypes and end-use parts — tolerances confirmed per batch, QA protocols attached',
   'Jigs, fixtures, and tooling for production lines',
-  'Custom components across named processes: FDM, SLA, SLS, MJF, powder-bed',
-  'Multi-material and multi-durometer assemblies built into a single part where the design supports it',
+  'Custom components made with MJF, SLS, or FDM',
+  'Material and assembly options reviewed against the part requirements',
   'Batch QA documentation, first-article inspection reports, and material certifications on request',
 ];
 

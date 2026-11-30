@@ -8,7 +8,7 @@ export default function Proof() {
             Project gallery coming soon
           </h2>
           <p className="mt-6 text-base leading-relaxed text-brand-muted lg:text-lg dark:text-brand-dark-muted">
-            Advanc3D is opening a dedicated contract-manufacturing track, and a public project gallery is being built out. We do not show fake testimonials or invented case studies here. If you would like representative project types and capability examples for your application — automotive, aerospace, industrial, appliance, consumer goods — request them on the engineering call. We will show you what we have shipped, with the tolerances, materials, and delivery windows it shipped under.
+            Advanced 3D is opening a dedicated contract-manufacturing track, and a public project gallery is being built out. We do not show fake testimonials or invented case studies here. If you would like representative project types and capability examples for your application — automotive, aerospace, industrial, appliance, consumer goods — request them on the engineering call. We will show you what we have shipped, with the tolerances, materials, and delivery windows it shipped under.
           </p>
           <div className="mt-10 flex justify-center">
             <a

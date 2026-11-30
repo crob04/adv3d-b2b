@@ -12,7 +12,7 @@ const steps = [
   {
     number: '03',
     heading: 'Manufacture and QA per batch.',
-    body: 'Parts are produced on a multi-process floor — FDM, SLA, SLS, MJF, multi-durometer — and measured on the bench at every batch. Dimensional accuracy, surface finish, and material performance are documented per batch. Production yield is held at the level named in the quote. QA protocols and material certifications travel with the parts.',
+    body: 'We build the parts using the process and material agreed in the quote. Tell us which dimensions, finishes, or records need to be checked before shipment.',
   },
   {
     number: '04',

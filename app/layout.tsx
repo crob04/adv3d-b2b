@@ -6,12 +6,12 @@ import Nav from '@/components/Nav';
 const gaId = process.env.NEXT_PUBLIC_GA_ID?.trim();
 
 export const metadata: Metadata = {
-  title: 'Advanc3D — Contract Manufacturing for OEM and White-Label Partners',
+  title: 'Advanced 3D — Contract Manufacturing for OEM and White-Label Partners',
   description:
     'Production-grade additive manufacturing and white-label digital foundry for OEM sourcing teams and design studios. Engineering review at intake, tolerance-confirmed output, NDA available on request.',
   metadataBase: new URL('https://adv3d-b2b.vercel.app'),
   openGraph: {
-    title: 'Advanc3D — Contract Manufacturing for OEM and White-Label Partners',
+    title: 'Advanced 3D — Contract Manufacturing for OEM and White-Label Partners',
     description:
       'Production-grade additive manufacturing and white-label digital foundry for OEM sourcing teams and design studios.',
     type: 'website',

@@ -50,7 +50,7 @@ export default function WhyUs() {
                   Multi-process and multi-material on a coordinated shop floor.
                 </h3>
                 <p className="mt-4 text-base leading-relaxed text-brand-muted lg:text-lg dark:text-brand-dark-muted">
-                  FDM, SLA, SLS, MJF, and powder-bed processes run on a single US-based production floor, scaled to support industrial and automotive applications at Tier 1 supplier volumes. Multi-durometer and flexible material assemblies are built into a single part where the design supports it. Large-format fabrication is available for parts that need it. The shop picks the right process per part instead of telling you what process they have left.
+                  We run MJF, SLS, and FDM in Kinston, North Carolina. Share your design, required material, and expected volume so we can review process fit and capacity before quoting.
                 </p>
               </div>
               <div className="relative min-h-[260px] lg:col-span-5 lg:min-h-[420px]">

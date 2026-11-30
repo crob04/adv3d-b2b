@@ -5,7 +5,7 @@ const faqs = [
   },
   {
     q: 'Can your production floor handle my volume as I scale?',
-    a: 'Yes. We run FDM, SLA, SLS, MJF, and powder-bed processes on a single coordinated shop floor in the United States — no outsourced production chain. Lead times are quoted per batch with named delivery windows, typically measured in business days, and we escalate to additional machine capacity as your order grows. Production volume and scalability are part of the engineering conversation at intake: if your demand is going to climb, we plan for it before the first run, not after the bottleneck.',
+    a: 'We run MJF, SLS, and FDM in Kinston, North Carolina. Share your current batch size and forecast so we can confirm capacity and timing for the first run and repeat orders.',
   },
   {
     q: 'Will you contact my clients, expose my margins, or leak my IP?',
@@ -17,7 +17,7 @@ const faqs = [
   },
   {
     q: 'What are the MOQs, lead times, and materials library?',
-    a: 'MOQs are process-dependent. FDM and SLA start at single-unit functional prototypes; SLS and MJF are typically quoted at low double-digit batch minimums for powder-bed efficiency. Lead times are quoted per batch with named delivery windows, typically measured in business days, not weeks. The materials library is built around engineering-grade thermoplastics (ABS, ASA, PC, nylon variants), photopolymer resins, and TPU flexible material; specialty materials are quoted on request against your spec sheet.',
+    a: 'Send the part dimensions, intended use, required grade, and quantity. We will confirm the process, material, any minimum batch size, and lead time in the quote.',
   },
   {
     q: 'Where are parts manufactured?',

@@ -52,16 +52,16 @@ export default function Nav() {
       className={`sticky top-0 z-50 w-full border-b border-black/10 backdrop-blur-md transition-colors duration-200 dark:border-white/10 ${navBackground}`}
     >
       <div className="container-edge flex h-16 items-center justify-between">
-        <a href="#top" className="flex items-center gap-3">
+        <a href="https://advanc3dinc.com/" aria-label="Advanced 3D main website" className="flex items-center gap-3">
           <Image
             src="/assets/logo.jpg"
-            alt="Advanc3D — Beyond Digital"
+            alt=""
             width={36}
             height={36}
             className="h-9 w-9 rounded-full object-cover"
           />
           <span className="font-display text-xl tracking-tight text-brand-text dark:text-brand-dark-text">
-            Advanc3D
+            Advanced 3D
           </span>
         </a>
 
