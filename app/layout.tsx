@@ -40,6 +40,18 @@ export default function RootLayout({
                 window.gtag = gtag;
                 gtag('js', new Date());
                 gtag('config', '${gaId}');
+                document.addEventListener('click', function (event) {
+                  var link = event.target && event.target.closest ? event.target.closest('a[href]') : null;
+                  if (!link) return;
+                  var href = link.getAttribute('href') || '';
+                  if (href.indexOf('mailto:') === 0) {
+                    gtag('event', 'email_click', { page_location: location.href });
+                  } else if (href.indexOf('tel:') === 0) {
+                    gtag('event', 'phone_click', { page_location: location.href });
+                  } else if (link.hostname !== location.hostname && (link.pathname.indexOf('/contact-us') === 0 || link.pathname.indexOf('/request-a-quote') === 0)) {
+                    gtag('event', 'contact_form_click', { page_location: location.href, link_url: link.href });
+                  }
+                }, true);
               `}
             </Script>
           </>
