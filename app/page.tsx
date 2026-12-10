@@ -63,7 +63,7 @@ export default function Home() {
               <h3>White-label 3D printing service</h3>
               <p>Add manufacturing capacity to work you deliver to clients, from overflow printing for print farms and design studios to parts for resellers and Shopify or Etsy sellers. Start by agreeing who approves the job and who receives the parts.</p>
               <ul><li>Describe a sample job without sharing restricted files.</li><li>Ask about confidentiality and an appropriate transfer route.</li><li>Identify packaging, labeling, reporting, and delivery requirements, including whether parts ship to you or to your customer.</li></ul>
-              <a className="button secondary" href="mailto:partnerships@advanc3d.com?subject=White-label%20manufacturing%20inquiry&amp;body=Hi%20Advanced%203D%2C%0A%0AI%27d%20like%20to%20discuss%20a%20white-label%20manufacturing%20relationship.%0A%0APart%20or%20project%3A%0AEstimated%20quantity%3A%0APackaging%20or%20delivery%20needs%3A%0AConfidentiality%20or%20file-transfer%20requirements%3A%0A">Draft a partnership email</a>
+              <a className="button secondary" href="mailto:hello@adv3dinc.com?subject=White-label%20manufacturing%20inquiry&amp;body=Hi%20Advanced%203D%2C%0A%0AI%27d%20like%20to%20discuss%20a%20white-label%20manufacturing%20relationship.%0A%0APart%20or%20project%3A%0AEstimated%20quantity%3A%0APackaging%20or%20delivery%20needs%3A%0AConfidentiality%20or%20file-transfer%20requirements%3A%0A">Draft a partnership email</a>
               <p className="fine">Opens your email app. Prefer the web? <ContactLink intent="white_label">Use the contact form</ContactLink> and mention white-label manufacturing.</p>
             </article>
           </div>
