@@ -6,8 +6,8 @@ import Nav from '@/components/Nav';
 const gaId = process.env.NEXT_PUBLIC_GA_ID?.trim();
 
 const siteUrl = 'https://b2b.advanc3dinc.com';
-const title = 'Production 3D Printing & White-Label Manufacturing | Advanced 3D';
-const description = 'Scope short-run and repeat production parts, tooling, and white-label manufacturing with Advanced 3D in Kinston, North Carolina.';
+const title = 'Contract 3D Printing in North Carolina | Advanced 3D';
+const description = 'Production and contract 3D printing made in Kinston, North Carolina: HP Multi Jet Fusion parts, bridge production, jigs and fixtures, and white-label 3D printing.';
 
 export const metadata: Metadata = {
   title,
